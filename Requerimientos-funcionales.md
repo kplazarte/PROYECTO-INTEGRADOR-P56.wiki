@@ -1,4 +1,3 @@
-### Requerimientos funcionales
 **Módulo de Seguridad** 👮🏽‍♀️
 > 
 Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
