@@ -4,8 +4,8 @@
 
 
 ***
-Es una aplicación web de código abierto. Nuestro software es probado diariamente para así controlar cualquier tipo de errores que puedan surgir con cada modificación.
-
+Es una aplicación web de código abierto. Nuestro programa es probado cada cierto periodo de tiempo para así controlar cualquier tipo de errores que puedan surgir con cada modificación.
+ 
 
 
 
