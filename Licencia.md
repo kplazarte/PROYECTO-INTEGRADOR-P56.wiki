@@ -12,4 +12,5 @@ Esta licencia es una Licencia de software libre permisiva lo que significa que i
 > 
 **¿Porque escogimos esta licencia?**
 > 
+porque es permisiva y simple con condiciones que solo requieren la preservacion de los derechos de autor y avisos de licencia. Esta licencia permite reutilizar el software así licenciado tanto para ser software libre como para ser software no libre, y en nuestro proyecto solo queremos conservar los derechos de autor.
 
