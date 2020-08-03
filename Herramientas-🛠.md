@@ -7,7 +7,7 @@
 > 
 **Librerias** 
 > 
-* **PrimeFaces. ** Es una biblioteca de componentes para JavaServer Faces de código abierto que facilitan la creación de las aplicaciones web.
+* **PrimeFaces.** Es una biblioteca de componentes para JavaServer Faces de código abierto que facilitan la creación de las aplicaciones web.
 * 
 
 
