@@ -1,5 +1,7 @@
 **Inicio**
 > 
+Bienvenido a el Wiki del Proyecto Integrador.
+> 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/inicio.jpg)
 
 
