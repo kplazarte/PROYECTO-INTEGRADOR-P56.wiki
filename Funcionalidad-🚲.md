@@ -37,3 +37,5 @@ En el modulo invitado tambien se procede a crear un link donde se encuentra un e
 **Módulo de Seguridad** 👮🏽‍♀️
 > 
 Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
+Se realiza el diseño del login asi como su configuracion para que el administrador pueda loguearse segun la base de datos que se tiene generada asi como tambien se verifica los campos 
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/3.png)
