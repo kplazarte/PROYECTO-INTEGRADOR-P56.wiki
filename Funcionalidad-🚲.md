@@ -32,3 +32,9 @@ Tambien se crea un link contactanos donde se encuentra el nombre de de los repon
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.2.png)
 
+En el modulo invitado tambien se procede a crear un link donde se encuentra un ejemplo de un reporte los cuales van hacer generados en el modulo de usuarios 
+
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.png)
+
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.1.png)
+
