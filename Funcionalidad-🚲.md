@@ -25,4 +25,6 @@ Para poder comenzar con el modulo de invitado se debe primero crear un proyecto 
 Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces asi como con estilos css donde se encuentra una pequeña reseña de lo que trata el programa y diferentes opciones para logearse mediante usuario o administrador asi como los links hacia los repositorios y la wiki.
 ![](https://github.com/kplazarte//PROYECTO-INTEGRADOR-P56/blob/master/1.png)
 Finalmente se genera un reporte de ejemplo realizado mediante Pentaho
+> 
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/inicio.jpg)
 
