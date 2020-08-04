@@ -18,17 +18,17 @@ Además los reportes tienen que constar de al menos 3 ejes de análisis y deber�
 Este módulo se accede sin necesidad de autenticación. Muestra información básica de la aplicación para visitantes. Contiene un resumen de los indicadores que maneja el sistema y gráficas básicas. Los visitantes en esta parte no pueden aplicar filtros ni generar reportes. También debe mostrar información sobre los autores del sistema y los enlaces al repositorio de software.
 
 Para poder comenzar con el modulo de invitado se debe primero crear un proyecto en Netbeans del tipo Web Apllication se le asigna un nombre y se selecciona el Framework Java Server Faces y el componente PrimeFaces
-Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces asi como con estilos css donde se encuentra una pequeña reseña de lo que trata el programa y diferentes opciones para logearse mediante usuario o administrador asi como los links hacia los repositorios y la wiki.
+Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces así como con estilos css donde se encuentra una pequeña reseña de lo que trata el programa y diferentes opciones para logearse mediante usuario o administrador así como los links hacia los repositorios y la wiki.
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.png)
 
-Tambien se crea un link contactanos donde se encuentra el nombre de de los reponsables del programas asi como el correo electronico de cada uno
+También se crea un link contáctanos donde se encuentra el nombre de de los responsables del programas así como el correo electrónico de cada uno
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.1.png)
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.2.png)
 
-En el modulo invitado tambien se procede a crear un link donde se encuentra un ejemplo de un reporte los cuales van hacer generados en el modulo de usuarios 
+En el modulo invitado también se procede a crear un link donde se encuentra un ejemplo de un reporte los cuales van hacer generados en el modulo de usuarios 
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.png)
 
@@ -37,5 +37,11 @@ En el modulo invitado tambien se procede a crear un link donde se encuentra un e
 **Módulo de Seguridad** 👮🏽‍♀️
 > 
 Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
-Se realiza el diseño del login asi como su configuracion para que el administrador pueda loguearse segun la base de datos que se tiene generada asi como tambien se verifica los campos 
+Se realiza el diseño del login así como su configuración para que el administrador pueda loguearse según la base de datos que se tiene generada así como también que se verifiquen los campos 
+
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/3.png)
+
+En la pagina del administrador se podrá crear usuarios ver usuarios modificar usuarios así como eliminar usuarios 
+
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/4.png)
+
