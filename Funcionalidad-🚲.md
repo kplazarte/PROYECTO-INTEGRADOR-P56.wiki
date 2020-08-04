@@ -1,11 +1,11 @@
-**Módulo de Seguridad** 👮🏽‍♀️
-> 
-Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
-> 
 Existen tres tipos de usuarios:  
 * Invitado quien no necesita registrarse para acceder a la información pública del portal.
 * Administrador quien tiene acceso al módulo de seguridad.
 * Usuario registrado que puede visualizar reportes especializados en el módulo de reportes.
+> 
+**Módulo de Seguridad** 👮🏽‍♀️
+> 
+Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
 > 
 **Módulo Reportes** 📊
 > 
