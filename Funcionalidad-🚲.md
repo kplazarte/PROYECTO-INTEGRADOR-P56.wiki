@@ -44,4 +44,14 @@ Se realiza el diseño del login así como su configuración para que el administ
 En la pagina del administrador se podrá crear usuarios ver usuarios modificar usuarios así como eliminar usuarios 
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/4.png)
+Para crear un usuario los campos se encuentran verificados
 
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/5.png)
+
+Ver Usuario
+
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/6.png)
+
+Modificar Usuario
+
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/7.png)
