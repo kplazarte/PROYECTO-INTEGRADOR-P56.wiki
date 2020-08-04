@@ -23,6 +23,7 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 
 Para poder comenzar con el modulo de invitado se debe primero crear un proyecto en Netbeans del tipo Web Apllication se le asigna un nombre y se selecciona el Framework Java Server Faces y el componente PrimeFaces
 Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces asi como con estilos css donde se encuentra una pequeña reseña de lo que trata el programa y diferentes opciones para logearse mediante usuario o administrador asi como los links hacia los repositorios y la wiki.
+
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/commit/b8f786a6bd4d7194da078cdc1f3b7a2ac31cf6ec#diff-55a2284713421b7dea539d406197c78e)
 
 
