@@ -26,6 +26,9 @@ Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.png)
 
+Tambien se crea un link contactanos donde se encuentra el nombre de de los reponsables del programas asi como el correo electronico de cada uno
+
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.2.png)
 
 
 
