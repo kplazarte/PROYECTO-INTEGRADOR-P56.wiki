@@ -3,10 +3,6 @@ Existen tres tipos de usuarios:
 * Administrador quien tiene acceso al módulo de seguridad.
 * Usuario registrado que puede visualizar reportes especializados en el módulo de reportes.
 > 
-**Módulo de Seguridad** 👮🏽‍♀️
-> 
-Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
-> 
 **Módulo Reportes** 📊
 > 
 Este módulo consiste en la creación y publicación de reportes avanzados, cuya fuente de información será la base de datos multidimensional (Almacén de datos), cada uno de los reportes deben ser presentados en una aplicación web, desde la cual el usuario ingresará o seleccionará los criterios de búsqueda para generar el reporte. Los reportes deberán ser para contestar las preguntas que cada grupo tendrá en el archivo de requerimientos del Datawarehouse.
@@ -37,4 +33,7 @@ En el modulo invitado tambien se procede a crear un link donde se encuentra un e
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.png)
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.1.png)
-
+> 
+**Módulo de Seguridad** 👮🏽‍♀️
+> 
+Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
