@@ -20,3 +20,9 @@ Además los reportes tienen que constar de al menos 3 ejes de análisis y deber�
 **Módulo de invitado** ✉
 > 
 Este módulo se accede sin necesidad de autenticación. Muestra información básica de la aplicación para visitantes. Contiene un resumen de los indicadores que maneja el sistema y gráficas básicas. Los visitantes en esta parte no pueden aplicar filtros ni generar reportes. También debe mostrar información sobre los autores del sistema y los enlaces al repositorio de software.
+
+Para poder comenzar con el modulo de invitado se debe primero crear un proyecto en Netbeans del tipo Web Apllication se le asigna un nombre y se selecciona el Framework Java Server Faces y el componente PrimeFaces
+Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces asi como con estilos css donde se encuentra una pequeña reseña de lo que trata el programa y diferentes opciones para logearse mediante usuario o administrador asi como los links hacia los repositorios y la wiki.
+![](https://github.com/kplazarte//PROYECTO-INTEGRADOR-P56/blob/master/1.png
+Finalmente se genera un reporte de ejemplo realizado mediante Pentaho
+
