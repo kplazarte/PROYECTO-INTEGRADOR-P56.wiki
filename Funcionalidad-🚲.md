@@ -21,23 +21,10 @@ En el modulo invitado también se procede a crear un link donde se encuentra un 
 > 
 Este módulo permite la administración de usuarios (creación de usuarios, cambio de clave, bloqueo de usuarios y consulta de usuarios). Además, en este módulo se guarda el registro de las actividades realizadas en la base de datos mediante auditoría.  
 Se realiza el diseño del login así como su configuración para que el administrador pueda loguearse según la base de datos que se tiene generada así como también que se verifiquen los campos 
+En la pagina del administrador se podrá crear usuarios ver usuarios modificar usuarios así como eliminar usuarios 
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/3.png)
 
-En la pagina del administrador se podrá crear usuarios ver usuarios modificar usuarios así como eliminar usuarios 
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/4.png)
-Para crear un usuario los campos se encuentran verificados
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/5.png)
-
-Ver Usuario
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/6.png)
-
-Modificar Usuario
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/7.png)
 **Módulo Reportes** 📊
 > 
 Este módulo consiste en la creación y publicación de reportes avanzados, cuya fuente de información será la base de datos multidimensional (Almacén de datos), cada uno de los reportes deben ser presentados en una aplicación web, desde la cual el usuario ingresará o seleccionará los criterios de búsqueda para generar el reporte. Los reportes deberán ser para contestar las preguntas que cada grupo tendrá en el archivo de requerimientos del Datawarehouse.
