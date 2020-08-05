@@ -32,7 +32,7 @@ Los tipos de reportes que deberán presentar son:
 * Tipo texto
 * Con gráficos de barras
 * Con gráficos tipo pastel
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/fin.png)
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/reporte2.png)
 > 
 Además los reportes tienen que constar de al menos 3 ejes de análisis y deberán ser desarrollados en Pentaho Report Designer (PRD)
 > 
