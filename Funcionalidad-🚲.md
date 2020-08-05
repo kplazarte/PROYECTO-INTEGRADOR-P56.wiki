@@ -23,7 +23,7 @@ Este módulo permite la administración de usuarios (creación de usuarios, camb
 Se realiza el diseño del login así como su configuración para que el administrador pueda loguearse según la base de datos que se tiene generada así como también que se verifiquen los campos 
 En la pagina del administrador se podrá crear usuarios ver usuarios modificar usuarios así como eliminar usuarios 
 
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/3.png)
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/4.png)
 
 **Módulo Reportes** 📊
 > 
