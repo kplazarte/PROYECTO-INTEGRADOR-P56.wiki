@@ -10,6 +10,7 @@ Los tipos de reportes que deberán presentar son:
 * Tipo texto
 * Con gráficos de barras
 * Con gráficos tipo pastel
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/fin.png)
 > 
 Además los reportes tienen que constar de al menos 3 ejes de análisis y deberán ser desarrollados en Pentaho Report Designer (PRD)
 > 
@@ -19,20 +20,13 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 
 Para poder comenzar con el modulo de invitado se debe primero crear un proyecto en Netbeans del tipo Web Apllication se le asigna un nombre y se selecciona el Framework Java Server Faces y el componente PrimeFaces
 Posteriormente se comienza a crear las pantallas de invitado mediante PrimeFaces así como con estilos css donde se encuentra una pequeña reseña de lo que trata el programa y diferentes opciones para logearse mediante usuario o administrador así como los links hacia los repositorios y la wiki.
+En el modulo invitado también se procede a crear un link donde se encuentra un ejemplo de un reporte los cuales van hacer generados en el modulo de usuarios 
+En el modulo invitado también se procede a crear un link donde se encuentra un ejemplo de un reporte los cuales van hacer generados en el modulo de usuarios 
+
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.png)
 
-También se crea un link contáctanos donde se encuentra el nombre de de los responsables del programas así como el correo electrónico de cada uno
 
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.1.png)
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/1.2.png)
-
-En el modulo invitado también se procede a crear un link donde se encuentra un ejemplo de un reporte los cuales van hacer generados en el modulo de usuarios 
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.png)
-
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/2.1.png)
 > 
 **Módulo de Seguridad** 👮🏽‍♀️
 > 
