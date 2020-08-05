@@ -3,17 +3,6 @@ Existen tres tipos de usuarios:
 * Administrador quien tiene acceso al módulo de seguridad.
 * Usuario registrado que puede visualizar reportes especializados en el módulo de reportes.
 > 
-**Módulo Reportes** 📊
-> 
-Este módulo consiste en la creación y publicación de reportes avanzados, cuya fuente de información será la base de datos multidimensional (Almacén de datos), cada uno de los reportes deben ser presentados en una aplicación web, desde la cual el usuario ingresará o seleccionará los criterios de búsqueda para generar el reporte. Los reportes deberán ser para contestar las preguntas que cada grupo tendrá en el archivo de requerimientos del Datawarehouse.
-Los tipos de reportes que deberán presentar son:
-* Tipo texto
-* Con gráficos de barras
-* Con gráficos tipo pastel
-![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/fin.png)
-> 
-Además los reportes tienen que constar de al menos 3 ejes de análisis y deberán ser desarrollados en Pentaho Report Designer (PRD)
-> 
 **Módulo de invitado** ✉
 > 
 Este módulo se accede sin necesidad de autenticación. Muestra información básica de la aplicación para visitantes. Contiene un resumen de los indicadores que maneja el sistema y gráficas básicas. Los visitantes en esta parte no pueden aplicar filtros ni generar reportes. También debe mostrar información sobre los autores del sistema y los enlaces al repositorio de software.
@@ -49,3 +38,14 @@ Ver Usuario
 Modificar Usuario
 
 ![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/7.png)
+**Módulo Reportes** 📊
+> 
+Este módulo consiste en la creación y publicación de reportes avanzados, cuya fuente de información será la base de datos multidimensional (Almacén de datos), cada uno de los reportes deben ser presentados en una aplicación web, desde la cual el usuario ingresará o seleccionará los criterios de búsqueda para generar el reporte. Los reportes deberán ser para contestar las preguntas que cada grupo tendrá en el archivo de requerimientos del Datawarehouse.
+Los tipos de reportes que deberán presentar son:
+* Tipo texto
+* Con gráficos de barras
+* Con gráficos tipo pastel
+![](https://github.com/kplazarte/PROYECTO-INTEGRADOR-P56/blob/master/imagenes/fin.png)
+> 
+Además los reportes tienen que constar de al menos 3 ejes de análisis y deberán ser desarrollados en Pentaho Report Designer (PRD)
+> 
